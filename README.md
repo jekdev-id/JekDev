@@ -1,6 +1,6 @@
 # JekDev 🚀
 
-Home of **Jek Dev** — web, apps & games by Khoiru Rozikin.
+Home of **Jek Dev** — web, apps & games by JekDev.
 
 Things people actually use, built step by step.
 
